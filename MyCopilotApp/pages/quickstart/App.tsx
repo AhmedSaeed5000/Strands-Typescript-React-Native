@@ -4,7 +4,7 @@ import { ChatScreen } from "./src/ChatScreen";
 
 const runtimeUrl =
   Platform.OS === "android"
-    ? "http://10.0.2.2:8341/api/copilotkit" // CHANGED: harness port 8341 (doc: 8200; the doc's server.ts takes PORT)
+    ? "http://10.0.2.2:8391/api/copilotkit" // CHANGED: harness port 8391 (doc: 8200; the doc's server.ts takes PORT)
     : "http://localhost:8200/api/copilotkit";
 
 export default function App() {

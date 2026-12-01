@@ -1,7 +1,7 @@
 # Autorecorder (React Native)
 
 Films one clip per working doc page: the docs page and the page's code in Chromium, then the demo on
-the Android emulator. The demo window is the device mirror (`actions/android-mirror.ts`, port 8349): a
+the Android emulator. The demo window is the device mirror (`actions/android-mirror.ts`, port 8399): a
 local page that shows the emulator screen live. Every tap, prompt and key goes to the device over adb
 (`actions/android.actions.ts`, helpers in `actions/adb.ts`); the cursor glides to the same spot on the
 mirror so the clip reads like someone using the emulator window. Nothing is drawn over the app.
@@ -21,7 +21,7 @@ npx playwright install chromium
 npm run doctor                    # is the configuration sane?
 npm run record -- --list          # pages and their order
 npm run record -- --pages=<id>    # film pages (starts the device mirror itself)
-npm run mirror                    # the device mirror alone (http://localhost:8349/?page=<id>)
+npm run mirror                    # the device mirror alone (http://localhost:8399/?page=<id>)
 npm run probe -- <id>...          # Android probe: no clip, result.json + screenshots per page
 ```
 

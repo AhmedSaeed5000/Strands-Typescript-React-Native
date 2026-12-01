@@ -444,7 +444,7 @@ jobs:
           mkdir -p logs
           # NO_EMU skips every adb/emulator call (its ANDROID_HOME default is Windows-only).
           NO_EMU=1 nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8340/status 8341/api/copilotkit/info 8342/ 8343/; do
+          for hp in 8390/status 8391/api/copilotkit/info 8392/ 8393/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             for i in $(seq 1 60); do
@@ -452,14 +452,14 @@ jobs:
               sleep 5
             done
             if [ -z "$ok" ]; then
-              case "$port" in 8340) echo "::error::Metro :8340 did not come up"; tail -n 40 logs/*.log; exit 1 ;; esac
+              case "$port" in 8390) echo "::error::Metro :8390 did not come up"; tail -n 40 logs/*.log; exit 1 ;; esac
               echo "::warning::server on :$port did not come up; pages that use it will show the error"; tail -n 40 logs/*.log
               continue
             fi
             echo "up: :$port$path"
           done
           # Warm the bundle so the first page does not wait on Metro's cold transform.
-          curl -s -o /dev/null --max-time 600 "http://localhost:8340/index.bundle?platform=android&dev=true&minify=false" && echo "bundle warmed" || echo "::warning::bundle warm-up failed"
+          curl -s -o /dev/null --max-time 600 "http://localhost:8390/index.bundle?platform=android&dev=true&minify=false" && echo "bundle warmed" || echo "::warning::bundle warm-up failed"
 
       - name: Enable KVM
         run: |

@@ -1,4 +1,4 @@
-// ADDED: one Express server (port 8343) for every guide page's Strands agent. Each agent is served the way
+// ADDED: one Express server (port 8393) for every guide page's Strands agent. Each agent is served the way
 // the React quickstart's main.ts does it (createStrandsApp(aguiAgent, { path: "/" })), mounted at /<page>;
 // the doc's app.listen(8000) becomes the harness port (QA-RULES §4). The page runtimes
 // (MyCopilotApp/runtime/pages-server.ts) reach each one with an HttpAgent.
@@ -29,7 +29,7 @@ app.get("/", (_req, res) => {
   res.type("text/plain").send("strands agents: " + Object.keys(AGENTS).join(", "));
 });
 
-const port = Number(process.env.PORT ?? 8343);
+const port = Number(process.env.PORT ?? 8393);
 app.listen(port, () => {
   console.log(`Strands agents listening on http://localhost:${port}/<agent>`);
 });

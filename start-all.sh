@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # CHANGED: starts the AWS Strands (TypeScript) + React Native harness on its harness ports (never 3000/8000).
-#   8340 Metro (doc: npx react-native start, default 8081); the app reaches it at 10.0.2.2:8340
-#   8341 the quickstart's Copilot Runtime (MyCopilotApp/server.ts, doc port 8200, its own PORT override)
-#   8342 page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Strands agent
-#   8343 Strands agent server (backend/agent_server.ts, Node), every guide page's Strands agent
+#   8390 Metro (doc: npx react-native start, default 8081); the app reaches it at 10.0.2.2:8390
+#   8391 the quickstart's Copilot Runtime (MyCopilotApp/server.ts, doc port 8200, its own PORT override)
+#   8392 page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Strands agent
+#   8393 Strands agent server (backend/agent_server.ts, Node), every guide page's Strands agent
 #        (doc: app.listen(8000) in the React quickstart's main.ts)
-#   8349 device mirror: started by the recorder itself (npm run record / npm run mirror), not here
+#   8399 device mirror: started by the recorder itself (npm run record / npm run mirror), not here
 # Usage: bash start-all.sh            servers + emulator (AVD $AVD, default qa_pixel) + install the app
 #        NO_EMU=1 bash start-all.sh   servers only (CI: the workflow boots the emulator)
 # Keys: backend/.env and MyCopilotApp/.env (OPENAI_API_KEY), written from 4-private/.env or by ci/write-env.sh.
@@ -20,11 +20,11 @@ if [ -z "${NO_EMU:-}" ] && ! "$ADB" devices | grep -q "emulator-"; then
 fi
 
 # Doc (React quickstart, TypeScript tab): export OPENAI_API_KEY=... ; npx tsx main.ts
-(cd backend && set -a && . ./.env && set +a && PORT=8343 npx tsx agent_server.ts > ../logs/agents-8343.log 2>&1) &
+(cd backend && set -a && . ./.env && set +a && PORT=8393 npx tsx agent_server.ts > ../logs/agents-8393.log 2>&1) &
 # Doc: export OPENAI_API_KEY=sk-... ; npx tsx server.ts
-(cd "$APP" && set -a && . ./.env && set +a && PORT=8341 npx tsx server.ts > ../logs/runtime-8341.log 2>&1) &
-(cd "$APP" && PORT=8342 npx tsx runtime/pages-server.ts > ../logs/runtime-8342.log 2>&1) &
-(cd "$APP" && npx react-native start --port 8340 > ../logs/metro-8340.log 2>&1) &
+(cd "$APP" && set -a && . ./.env && set +a && PORT=8391 npx tsx server.ts > ../logs/runtime-8391.log 2>&1) &
+(cd "$APP" && PORT=8392 npx tsx runtime/pages-server.ts > ../logs/runtime-8392.log 2>&1) &
+(cd "$APP" && npx react-native start --port 8390 > ../logs/metro-8390.log 2>&1) &
 
 if [ -z "${NO_EMU:-}" ]; then
   "$ADB" wait-for-device
@@ -37,8 +37,8 @@ if [ -z "${NO_EMU:-}" ]; then
     echo "no APK yet: bash tools/build-apk.sh"
   fi
   # The APK's dev server host = Metro on the host machine.
-  "$ADB" shell "run-as com.mycopilotapp.strandsts sh -c 'mkdir -p shared_prefs && echo \"<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\" standalone=\\\"yes\\\" ?><map><string name=\\\"debug_http_host\\\">10.0.2.2:8340</string></map>\" > shared_prefs/com.mycopilotapp.strandsts_preferences.xml'"
-  "$ADB" reverse tcp:8340 tcp:8340 || true
+  "$ADB" shell "run-as com.mycopilotapp.strandsts sh -c 'mkdir -p shared_prefs && echo \"<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\" standalone=\\\"yes\\\" ?><map><string name=\\\"debug_http_host\\\">10.0.2.2:8390</string></map>\" > shared_prefs/com.mycopilotapp.strandsts_preferences.xml'"
+  "$ADB" reverse tcp:8390 tcp:8390 || true
   echo "app ready; open a page: adb shell am start -a android.intent.action.VIEW -d stsqa://page/<id> com.mycopilotapp.strandsts"
 fi
 wait

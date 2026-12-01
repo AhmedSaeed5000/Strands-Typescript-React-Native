@@ -1,7 +1,7 @@
 /**
  * The device mirror: the demo window of a React Native clip.
  *
- * A small local HTTP server (PROJECT.frontendUrl, :8349) whose page shows the emulator screen inside a
+ * A small local HTTP server (PROJECT.frontendUrl, :8399) whose page shows the emulator screen inside a
  * phone frame, live, the way the Android Emulator window looks on a desktop. The recorder's browser
  * opens it as the demo "app" (demoUrl = <mirror>/?page=<id>); taps and typing go to the device through
  * adb (android.actions.ts), never through this page. Nothing is drawn over the app.

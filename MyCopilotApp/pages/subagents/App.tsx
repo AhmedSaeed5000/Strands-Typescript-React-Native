@@ -5,7 +5,7 @@ import { CopilotKitProvider } from "@copilotkit/react-native/headless";
 import { DelegationLog } from "./src/DelegationLog";
 import { CopilotChat } from "@copilotkit/react-native/components";
 
-const runtimeUrl = "http://10.0.2.2:8342/subagents/api/copilotkit"; // CHANGED: harness runtime for this page (emulator host 10.0.2.2)
+const runtimeUrl = "http://10.0.2.2:8392/subagents/api/copilotkit"; // CHANGED: harness runtime for this page (emulator host 10.0.2.2)
 
 export default function App() {
   return (

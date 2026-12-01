@@ -1,4 +1,4 @@
-// ADDED: Copilot Runtime for the guide pages that run on a Strands agent (port 8342). No React Native page
+// ADDED: Copilot Runtime for the guide pages that run on a Strands agent (port 8392). No React Native page
 // wires a Strands agent into the runtime; the wiring is the React quickstart's "Setup Copilot Runtime"
 // (https://docs.copilotkit.ai/strands-typescript: an HttpAgent pointing at the agent server). One runtime per
 // page, mounted at /<page-id>/api/copilotkit, with the page's agent under the id(s) the page's frontend uses.
@@ -8,7 +8,7 @@ import { HttpAgent } from "@ag-ui/client";
 import { CopilotRuntime } from "@copilotkit/runtime/v2";
 import { createCopilotNodeListener } from "@copilotkit/runtime/v2/node";
 
-const AGENT_SERVER = process.env.AGENT_SERVER_URL ?? "http://localhost:8343";
+const AGENT_SERVER = process.env.AGENT_SERVER_URL ?? "http://localhost:8393";
 // page id -> agent server path (backend/agent_server.ts) and the agent ids the page's frontend asks for
 const PAGES: Record<string, { path: string; ids?: string[] }> = {
   "frontend-tools": { path: "/chart" },
@@ -30,7 +30,7 @@ const listeners: [string, Listener][] = Object.entries(PAGES).map(([page, { path
   return [`/${page}/`, createCopilotNodeListener({ runtime, basePath: `/${page}/api/copilotkit`, cors: true }) as Listener];
 });
 
-const port = Number(process.env.PORT ?? 8342);
+const port = Number(process.env.PORT ?? 8392);
 createServer((req, res) => {
   const hit = listeners.find(([prefix]) => (req.url ?? "").startsWith(prefix));
   if (hit) return hit[1](req, res);

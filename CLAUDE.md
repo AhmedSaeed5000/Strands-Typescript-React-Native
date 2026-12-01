@@ -19,11 +19,11 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 ## This harness
 
 - Ports (never 3000 / 8000):
-  - **8340**: Metro (React Native dev server); the debug app reaches it at 10.0.2.2:8340
-  - **8341**: quickstart Copilot Runtime (MyCopilotApp/server.ts)
-  - **8342**: page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Strands agent
-  - **8343**: Strands agent server (backend/, Node)
-  - **8349**: device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window
+  - **8390**: Metro (React Native dev server); the debug app reaches it at 10.0.2.2:8390
+  - **8391**: quickstart Copilot Runtime (MyCopilotApp/server.ts)
+  - **8392**: page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Strands agent
+  - **8393**: Strands agent server (backend/, Node)
+  - **8399**: device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Built from the openai-agents-python/react-native reference (React Native CLI, Android); the agent backend is Node/TypeScript, started with `npx tsx`.
 - The doc's runtime port 8200 is overridden with its own `PORT`; guide pages' `localhost:8200` runtime URLs are `CHANGED:` to `10.0.2.2:<harness port>`.
