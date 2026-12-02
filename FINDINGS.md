@@ -23,6 +23,10 @@ Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/
 **#2** The page has no React Native frontend and no supervisor agent. The prose ends with "On the frontend, the delegation log is a reactive render of the `delegations` slot" and no code; the Code tab beside the demo has only the web (Next.js) app (`page.tsx` with `"use client"`, `delegation-log.tsx`, `route.ts`). The excerpts give the sub-agent tools and `makeSubagentStateFromResult`, but never the supervisor `Agent`, its system prompt, or the `toolBehaviors` that wire the state hook (those are only in the Code tab's `agent.ts`, whose `./model-factory`, `./prompts` and `./todo-state-sync` are never shown).
 - **Confirmed by harness:** `MyCopilotApp/pages/subagents/src/DelegationLog.tsx` and `backend/src/subagents/agent.ts` (`ADDED:`). Not probed yet.
 
+### [Headless Interrupts](https://docs.copilotkit.ai/react-native/strands-typescript/human-in-the-loop/headless)
+**#16 The interrupt_headless agent snippet is missing.**
+- **Result (team status document, 2026-12-02 alignment):** ❌. Status set from the team's document (Flow A2); the page is not filmed.
+
 ## Minor notes
 
 - **#3** `createModel()` is called by every `src/agent/agent.ts` excerpt and never defined or imported (`ReferenceError: createModel is not defined` as published); the React quickstart's `OpenAIModel` is the stand-in.

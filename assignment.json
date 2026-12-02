@@ -28,13 +28,14 @@
    "group": null,
    "child": false,
    "docPath": "quickstart",
-   "reachable": "sidebar",
+   "reachable": "in-content",
    "status": "❌",
    "findings": [
     1
    ],
    "notes": [
-    "Issue: only sets up CopilotKit's built-in agent, never a Strands agent; no React Native page shows how to serve or register one."
+    "Issue: only sets up CopilotKit's built-in agent, never a Strands agent; no React Native page shows how to serve or register one.",
+    "Reachability: no longer in the sidebar (drift 2026-12-02); linked from the guide pages' text (e.g. shared-state)."
    ],
    "links": []
   },
@@ -271,12 +272,14 @@
    "child": false,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     4,
-    9
+    9,
+    16
    ],
    "notes": [
+    "Issue: the interrupt_headless agent snippet is missing (team status document).",
     "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
    "links": [],
