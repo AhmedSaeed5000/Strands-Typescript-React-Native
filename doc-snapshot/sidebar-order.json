@@ -1,6 +1,6 @@
 {
  "root": "react-native/strands-typescript",
- "savedAt": "2026-11-30",
+ "savedAt": "2026-12-10",
  "pages": [
   {
    "url": "/react-native/strands-typescript",
@@ -135,13 +135,6 @@
    "group": [
     "Interactivity",
     "Human-in-the-loop"
-   ]
-  },
-  {
-   "url": "/react-native/strands-typescript/webmcp",
-   "name": "WebMCP",
-   "group": [
-    "Interactivity"
    ]
   },
   {
@@ -426,18 +419,10 @@
   },
   {
    "url": "/react-native/strands-typescript/deploy/langsmith",
-   "name": "LangSmith Platform",
+   "name": "LangSmith Deployment",
    "group": [
     "Backend",
     "Deployment"
-   ]
-  },
-  {
-   "url": "/react-native/strands-typescript/inspector",
-   "name": "Inspector",
-   "group": [
-    "Backend",
-    "Debugging"
    ]
   },
   {

@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/strands-typescript, found by following each page verbatim in this harness. Not probed on the emulator yet (owner hold before OpenAI calls): every entry below is proven from the doc text and from running the published code without a model call.
 
-Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.5, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `@babel/core` 7.29.13 (pinned, see #15) · `@strands-agents/sdk` 1.27.0, `@ag-ui/aws-strands` 1.0.2, `@modelcontextprotocol/sdk` 1.32.2, `express` 5.3.0, `openai` 6.49.0, `zod` 4.6.7 · Node 24.21.0, npm 11.19.0 · Android emulator (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30.
+Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.5, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `@babel/core` 7.29.13 (pinned, see #15) · `@strands-agents/sdk` 1.27.0, `@ag-ui/aws-strands` 1.0.2, `@modelcontextprotocol/sdk` 1.32.2, `express` 5.3.0, `openai` 6.49.0, `zod` 4.6.7 · Node 24.21.0, npm 11.19.0 · Android emulator (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-10.
 
 ## Dev blockers
 
@@ -35,7 +35,7 @@ Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/
 - **#6** Frontend Tools: the agent shown is the Components as Tools chart agent; its `SYSTEM_PROMPT` names `render_bar_chart`, never `filter_tasks`, though the page says "a model with no instruction about it will answer in prose and never call it".
 - **#8** Pausing the Agent for Input: `ResumeEnvelope` and `readResume` are used and never defined, and the "dedicated interrupt agent" (registered as `gen-ui-interrupt`) is never shown. The prose describes `@ag-ui/aws-strands` 0.2.3; a new install gets 1.0.2.
 - **#9** Headless Interrupts: no agent for `interrupt-headless` is given; the harness registers the Pausing the Agent for Input agent under that id.
-- **#10** Links to State Streaming (`shared-state/streaming`, from Shared State, Render agent state in your app, Agent Read-Only Context and Sub-agents) and State Rendering (`generative-ui/state-rendering`, from the Generative UI overview) answer 404.
+- **#10** Links to State Streaming (`shared-state/streaming`, from Shared State, Render agent state in your app, Agent Read-Only Context and Sub-agents) and State Rendering (`generative-ui/state-rendering`, from the Generative UI overview) have no page: in the browser they redirect to Shared State and to the Generative UI overview.
 - **#11** Agent Read-Only Context: "The setup above shows the code for your framework", but the page shows no agent setup.
 - **#12** Guide pages set `runtimeUrl = "http://localhost:8200/api/copilotkit"`; on the Android emulator `localhost` is the device (the comment points to the quickstart's `10.0.2.2`).
 - **#13** Markdown Rendering and Multimodal Attachments: the message list the snippets plug into is left to the reader (harness list added).

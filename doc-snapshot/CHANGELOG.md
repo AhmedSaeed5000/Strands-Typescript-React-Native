@@ -2,6 +2,16 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-10 (nav)
+
+- sidebar: added none; removed /react-native/strands-typescript/webmcp, /react-native/strands-typescript/inspector
+
+## 2026-12-10 (human-in-the-loop/governed-actions, quickstart, shared-state/agent-readonly)
+
+- human-in-the-loop/governed-actions: LOW prose (+1 / -1)
+- shared-state/agent-readonly: LOW prose (+1 / -1)
+- quickstart: LOW prose (+1 / -1)
+
 ## 2026-11-30
 
 - frontend-tools: NEW new (+184 / -0)

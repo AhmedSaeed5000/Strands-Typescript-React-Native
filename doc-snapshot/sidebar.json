@@ -1,6 +1,6 @@
 {
  "root": "react-native/strands-typescript",
- "savedAt": "2026-12-02",
+ "savedAt": "2026-12-10",
  "pages": [
   {
    "url": "/react-native/strands-typescript",
@@ -26,11 +26,6 @@
    "url": "/react-native/strands-typescript/generative-ui",
    "name": "Overview",
    "group": "Generative UI"
-  },
-  {
-   "url": "/react-native/strands-typescript/webmcp",
-   "name": "WebMCP",
-   "group": "Interactivity > Human-in-the-loop"
   },
   {
    "url": "/react-native/strands-typescript/multi-agent/subagents",
@@ -121,11 +116,6 @@
    "url": "/react-native/strands-typescript/threads-import",
    "name": "Add to Existing Threads",
    "group": "Agent capabilities > Strands Agents (TypeScript)"
-  },
-  {
-   "url": "/react-native/strands-typescript/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
   },
   {
    "url": "/react-native/strands-typescript/vs-code-extension",

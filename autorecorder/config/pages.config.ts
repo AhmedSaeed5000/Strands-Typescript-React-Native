@@ -4,7 +4,7 @@
  * The route is the mirror's query (`?page=<id>`): actions/android.actions.ts opens that page's screen
  * on the emulator (stsqa://page/<id>) and the demo window (actions/android-mirror.ts) shows it.
  * Prompts, send labels and extra steps come from tools/probe-prompts.json at take time.
- * Not registered (N/A, no screen): WebMCP (a no-op on React Native, says the page), Add to Existing
+ * Not registered (N/A, no screen): WebMCP (page removed from the React Native docs, 2026-12-10), Add to Existing
  * Threads (a CLI import, needs CopilotKit Intelligence).
  */
 import { definePages } from '../core/types';

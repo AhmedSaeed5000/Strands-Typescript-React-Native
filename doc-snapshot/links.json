@@ -1,6 +1,6 @@
 {
  "root": "react-native/strands-typescript",
- "savedAt": "2026-12-02",
+ "savedAt": "2026-12-10",
  "pages": {
   "/react-native/strands-typescript/multi-agent/subagents": [
    "/react-native/strands-typescript/shared-state",
@@ -9,8 +9,7 @@
   "/react-native/strands-typescript": [
    "/react-native/strands-typescript/backend/copilot-runtime",
    "/react-native/strands-typescript/build-with-agents",
-   "/react-native/strands-typescript/cli",
-   "/react-native/strands-typescript/inspector"
+   "/react-native/strands-typescript/cli"
   ],
   "/react-native/strands-typescript/build-with-agents": [],
   "/react-native/strands-typescript/frontend-tools": [
@@ -124,8 +123,7 @@
   "/react-native/strands-typescript/quickstart": [
    "/react-native/strands-typescript/backend/copilot-runtime",
    "/react-native/strands-typescript/build-with-agents",
-   "/react-native/strands-typescript/cli",
-   "/react-native/strands-typescript/inspector"
+   "/react-native/strands-typescript/cli"
   ],
   "/react-native/strands-typescript/programmatic-control": [
    "/react-native/strands-typescript/custom-look-and-feel/headless-ui",

@@ -310,11 +310,11 @@
    "group": "Interactivity",
    "child": false,
    "docPath": "webmcp",
-   "reachable": "sidebar",
+   "reachable": "none",
    "status": "N/A",
    "findings": [],
    "notes": [
-    "not filmable: the page says WebMCP is a no-op on React Native"
+    "page removed from the React Native docs (2026-12-10: gone from the sidebar, .md 404, the URL redirects to the quickstart)"
    ],
    "links": []
   },
@@ -378,10 +378,12 @@
    "group": "Debugging",
    "child": false,
    "docPath": "inspector",
-   "reachable": "sidebar",
+   "reachable": "none",
    "status": "N/A",
    "findings": [],
-   "notes": [],
+   "notes": [
+    "page removed from the React Native docs (2026-12-10: gone from the sidebar, .md 404, the URL redirects to the quickstart)"
+   ],
    "links": [],
    "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
   },
