@@ -4,8 +4,8 @@
  "repo": "Strands-Typescript-React-Native",
  "docBase": "https://docs.copilotkit.ai/react-native/strands-typescript/",
  "versions": {
-  "@copilotkit/react-native": "1.90.2",
-  "@copilotkit/runtime": "1.90.2",
+  "@copilotkit/react-native": "1.92.0",
+  "@copilotkit/runtime": "1.92.0",
   "@ag-ui/client": "1.0.5",
   "react-native": "0.88.1",
   "react": "19.3.0",
@@ -13,7 +13,7 @@
   "@babel/core": "7.29.13",
   "react-native-worklets": "0.14.0",
   "@strands-agents/sdk": "1.27.0",
-  "@ag-ui/aws-strands": "1.0.2",
+  "@ag-ui/aws-strands": "1.0.3",
   "openai": "6.49.0"
  },
  "testedContext": {

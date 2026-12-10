@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/strands-typescript, found by following each page verbatim in this harness. Not probed on the emulator yet (owner hold before OpenAI calls): every entry below is proven from the doc text and from running the published code without a model call.
 
-Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.5, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `@babel/core` 7.29.13 (pinned, see #15) · `@strands-agents/sdk` 1.27.0, `@ag-ui/aws-strands` 1.0.2, `@modelcontextprotocol/sdk` 1.32.2, `express` 5.3.0, `openai` 6.49.0, `zod` 4.6.7 · Node 24.21.0, npm 11.19.0 · Android emulator (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-10.
+Stack: `@copilotkit/react-native` 1.92.0, `@copilotkit/runtime` 1.92.0, `@ag-ui/client` 1.0.5, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `@babel/core` 7.29.13 (pinned, see #15) · `@strands-agents/sdk` 1.27.0, `@ag-ui/aws-strands` 1.0.3, `@modelcontextprotocol/sdk` 1.32.2, `express` 5.3.0, `openai` 6.49.0, `zod` 4.6.7 · Node 24.21.0, npm 11.19.0 · Android emulator (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-10.
 
 ## Dev blockers
 
