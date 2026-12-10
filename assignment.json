@@ -29,13 +29,14 @@
    "child": false,
    "docPath": "quickstart",
    "reachable": "in-content",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     1
    ],
    "notes": [
     "Issue: only sets up CopilotKit's built-in agent, never a Strands agent; no React Native page shows how to serve or register one.",
-    "Reachability: no longer in the sidebar (drift 2026-12-02); linked from the guide pages' text (e.g. shared-state)."
+    "Reachability: no longer in the sidebar (drift 2026-12-02); linked from the guide pages' text (e.g. shared-state).",
+    "Status ✅ from the team status document (2026-12-09): ⚠️ working, but the Strands agent setup snippets are missing. Was ❌; not probed."
    ],
    "links": []
   },
@@ -178,14 +179,15 @@
    "child": false,
    "docPath": "shared-state",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     4,
     7,
     10
    ],
    "notes": [
-    "Issue: the agent cannot be built from the page (BoardStateStrandsAgent, set_notes and helpers never given)."
+    "Issue: the agent cannot be built from the page (BoardStateStrandsAgent, set_notes and helpers never given).",
+    "Status ✅ from the team status document (2026-12-09): ⚠️ works once the missing set_notes tool is added. Was ❌; not probed."
    ],
    "links": []
   },
@@ -293,12 +295,13 @@
    "child": false,
    "docPath": "human-in-the-loop/governed-actions",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     14
    ],
    "notes": [
-    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)",
+    "Status ❌ from the team status document (2026-12-09): ❌ the send_email tool snippet is Python; no Strands equivalent (works for HITL). Was ✅; not probed."
    ],
    "links": [],
    "probed": false

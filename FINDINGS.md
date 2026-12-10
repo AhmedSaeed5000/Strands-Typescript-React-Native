@@ -10,6 +10,7 @@ Stack: `@copilotkit/react-native` 1.92.0, `@copilotkit/runtime` 1.92.0, `@ag-ui/
 
 **#1** The quickstart never connects a Strands agent: `server.ts` registers CopilotKit's built-in agent (`new BuiltInAgent({ model: "openai:gpt-6-luna", ... })`), and no React Native page shows how to serve a Strands agent (`createStrandsApp`) or register it in the runtime (`HttpAgent`). The page has no Strands code at all.
 - **Result:** following the page gives a chat with the built-in agent, never with a Strands agent; every guide page's `src/agent/*.ts` excerpt needs that wiring, which the reader has to find on the React quickstart (https://docs.copilotkit.ai/strands-typescript) or work out alone.
+- **Result (team status document, 2026-12-09):** ✅ (working, but the Strands agent setup snippets are missing). Status set from the team's document; the page is filmed (not probed).
 
 ### [Shared State](https://docs.copilotkit.ai/react-native/strands-typescript/shared-state)
 
@@ -17,6 +18,7 @@ Stack: `@copilotkit/react-native` 1.92.0, `@copilotkit/runtime` 1.92.0, `@ag-ui/
 - **Doc:** `export class ShowcaseStrandsAgent extends BoardStateStrandsAgent { ... }` · `set_notes: { stateFromArgs: notesStateFromArgs }`
 - **Error:** the page's two `src/agent/agent.ts` blocks, as published: `Error [ERR_MODULE_NOT_FOUND]: Cannot find module '.../state'`; with the page's `state.ts` in place, `BoardStateStrandsAgent` is still undefined.
 - **Confirmed by harness:** `backend/src/shared-state/` (`ADDED:` the adapter's `StrandsAgent` as the base class, `set_notes`, `parseToolInput` and `formatPreferencesBlock` copied from the Sub-agents page's Code tab, an `Agent` with the quickstart prompt). Not probed yet.
+- **Result (team status document, 2026-12-09):** ✅ (works once the missing set_notes tool is added). Status set from the team's document; the page is filmed (not probed).
 
 ### [Sub-agents](https://docs.copilotkit.ai/react-native/strands-typescript/multi-agent/subagents)
 
@@ -26,6 +28,10 @@ Stack: `@copilotkit/react-native` 1.92.0, `@copilotkit/runtime` 1.92.0, `@ag-ui/
 ### [Headless Interrupts](https://docs.copilotkit.ai/react-native/strands-typescript/human-in-the-loop/headless)
 **#16 The interrupt_headless agent snippet is missing.**
 - **Result (team status document, 2026-12-02 alignment):** ❌. Status set from the team's document (Flow A2); the page is not filmed.
+
+### [Governed Action Approval UI](https://docs.copilotkit.ai/react-native/strands-typescript/human-in-the-loop/governed-actions)
+
+- **#14** **Result (team status document, 2026-12-09):** ❌ (the send_email tool snippet is Python; no Strands equivalent (works for HITL)). Status set from the team's document; the page is not filmed.
 
 ## Minor notes
 
