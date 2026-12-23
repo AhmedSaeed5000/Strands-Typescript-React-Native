@@ -2,6 +2,11 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-21
+
+- webmcp: live HTTP 404, snapshot left as is
+- inspector: live HTTP 404, snapshot left as is
+
 ## 2026-12-10 (nav)
 
 - sidebar: added none; removed /react-native/strands-typescript/webmcp, /react-native/strands-typescript/inspector
