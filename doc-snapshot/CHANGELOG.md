@@ -2,6 +2,16 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-29
+
+- webmcp: live HTTP 404, snapshot left as is
+- inspector: live HTTP 404, snapshot left as is
+
+## 2026-12-28
+
+- webmcp: live HTTP 404, snapshot left as is
+- inspector: live HTTP 404, snapshot left as is
+
 ## 2026-12-21
 
 - webmcp: live HTTP 404, snapshot left as is
