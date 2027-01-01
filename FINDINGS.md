@@ -8,7 +8,7 @@ Stack: `@copilotkit/react-native` 1.93.1, `@copilotkit/runtime` 1.93.1, `@ag-ui/
 
 ### [Quickstart](https://docs.copilotkit.ai/react-native/strands-typescript/quickstart)
 
-**#1** The quickstart never connects a Strands agent: `server.ts` registers CopilotKit's built-in agent (`new BuiltInAgent({ model: "openai:gpt-6-luna", ... })`), and no React Native page shows how to serve a Strands agent (`createStrandsApp`) or register it in the runtime (`HttpAgent`). The page has no Strands code at all.
+**#1** The quickstart never connects a Strands agent: `server.ts` registers CopilotKit's built-in agent (`new BuiltInAgent({ model: "openai:gpt-6-luna", ... })`), and no React Native page shows how to serve a Strands agent (`createStrandsApp`) or register it in the runtime (`HttpAgent`). The page has no Strands code at all. The demo registers the React quickstart's agent instead (`MyCopilotApp/server.ts`); the doc's file is kept in `MyCopilotApp/doc-verbatim/server.ts`.
 - **Result:** following the page gives a chat with the built-in agent, never with a Strands agent; every guide page's `src/agent/*.ts` excerpt needs that wiring, which the reader has to find on the React quickstart (https://docs.copilotkit.ai/strands-typescript) or work out alone.
 - **Result (team status document, 2026-12-09):** ✅ (working, but the Strands agent setup snippets are missing). Status set from the team's document; the page is filmed (not probed).
 
@@ -33,6 +33,13 @@ Stack: `@copilotkit/react-native` 1.93.1, `@copilotkit/runtime` 1.93.1, `@ag-ui/
 
 - **#14** **Result (team status document, 2026-12-09):** ❌ (the send_email tool snippet is Python; no Strands equivalent (works for HITL)). Status set from the team's document; the page is not filmed.
 
+### [Render agent state in your app](https://docs.copilotkit.ai/react-native/strands-typescript/shared-state/rendering-in-app)
+
+**#17** The page gives no Strands agent that can read or change the `items` state its task board shows.
+- **Doc:** "Ask the agent to add a task called "Write the launch post"". The page has only the React Native side; it never shows a tool or agent that writes `items`.
+- **Result:** with the default agent from the React quickstart (https://docs.copilotkit.ai/strands-typescript), sent `items` and that prompt through the runtime (2027-01-01, local run, no emulator): "I can’t add tasks to your list from here", no change to `items`; asked what is on the board, it says it has no access to it.
+- Until 2027-01-01 the harness ran this page on CopilotKit's built-in agent, which has its own state tools, so the gap did not show.
+
 ## Minor notes
 
 - **#3** `createModel()` is called by every `src/agent/agent.ts` excerpt and never defined or imported (`ReferenceError: createModel is not defined` as published); the React quickstart's `OpenAIModel` is the stand-in.
@@ -47,3 +54,4 @@ Stack: `@copilotkit/react-native` 1.93.1, `@copilotkit/runtime` 1.93.1, `@ag-ui/
 - **#13** Markdown Rendering and Multimodal Attachments: the message list the snippets plug into is left to the reader (harness list added).
 - **#14** Governed Action Approval UI: the interrupt path's only agent is LangGraph Python (`agent.py`); the page is run with its `useHumanInTheLoop` path.
 - **#15** Prebuilt Components / Markdown: `react-native-streamdown` needs `react-native-worklets` Bundle Mode (Babel plugin, Metro config, a Metro patch), only described in that library's own guide. The app keeps the reference harness's Babel pin (7.29.13 / 7.29.14): with 7.29.16 every reply rendered by `/components` crashed there (`[Worklets] Tried to synchronously call a Remote Function`).
+- **#18** Prebuilt Components, Markdown Rendering, Headless UI and Multimodal Attachments define no Strands agent and link to none; the demos use the default agent from the React quickstart (https://docs.copilotkit.ai/strands-typescript).

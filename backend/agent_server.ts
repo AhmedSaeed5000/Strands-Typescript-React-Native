@@ -13,7 +13,7 @@ import { aguiAgent as interrupt } from "./src/interrupt/interrupt-agent";
 import { aguiAgent as supervisor } from "./src/subagents/agent";
 
 export const AGENTS: Record<string, StrandsAgent> = {
-  "/base": base, // React quickstart agent: Agent Read-Only Context, HITL Overview, Programmatic Control
+  "/base": base, // React quickstart agent: Quickstart + the chat pages (MyCopilotApp/server.ts), Agent Read-Only Context, HITL Overview, Programmatic Control
   "/chart": chart, // Frontend Tools, Components as Tools
   "/tool-rendering": weather,
   "/shared-state": sharedState,

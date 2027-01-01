@@ -36,7 +36,8 @@
    "notes": [
     "Issue: only sets up CopilotKit's built-in agent, never a Strands agent; no React Native page shows how to serve or register one.",
     "Reachability: no longer in the sidebar (drift 2026-12-02); linked from the guide pages' text (e.g. shared-state).",
-    "Status ✅ from the team status document (2026-12-09): ⚠️ working, but the Strands agent setup snippets are missing. Was ❌; not probed."
+    "Status ✅ from the team status document (2026-12-09): ⚠️ working, but the Strands agent setup snippets are missing. Was ❌; not probed.",
+    "Warning: this page doesn't define a Strands agent. The demo uses the default agent from the React quickstart (2027-01-01; CopilotKit's built-in agent before)."
    ],
    "links": []
   },
@@ -51,10 +52,12 @@
    "status": "✅",
    "findings": [
     12,
-    15
+    15,
+    18
    ],
    "notes": [
-    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)",
+    "Warning: this page doesn't define a Strands agent. The demo uses the default agent from the React quickstart (2027-01-01; CopilotKit's built-in agent before)."
    ],
    "links": [],
    "probed": false
@@ -70,10 +73,12 @@
    "status": "✅",
    "findings": [
     13,
-    15
+    15,
+    18
    ],
    "notes": [
-    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)",
+    "Warning: this page doesn't define a Strands agent. The demo uses the default agent from the React quickstart (2027-01-01; CopilotKit's built-in agent before)."
    ],
    "links": [],
    "probed": false
@@ -87,9 +92,12 @@
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
    "status": "✅",
-   "findings": [],
+   "findings": [
+    18
+   ],
    "notes": [
-    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)",
+    "Warning: this page doesn't define a Strands agent. The demo uses the default agent from the React quickstart (2027-01-01; CopilotKit's built-in agent before)."
    ],
    "links": [],
    "probed": false
@@ -104,10 +112,12 @@
    "reachable": "sidebar",
    "status": "✅",
    "findings": [
-    13
+    13,
+    18
    ],
    "notes": [
-    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)",
+    "Warning: this page doesn't define a Strands agent. The demo uses the default agent from the React quickstart (2027-01-01; CopilotKit's built-in agent before)."
    ],
    "links": [],
    "probed": false
@@ -201,10 +211,13 @@
    "reachable": "sidebar",
    "status": "✅",
    "findings": [
-    10
+    10,
+    17
    ],
    "notes": [
-    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)",
+    "Warning: this page doesn't define a Strands agent. The demo uses the default agent from the React quickstart (2027-01-01; CopilotKit's built-in agent before).",
+    "Warning: the default agent can't read or update the `items` state (local run 2027-01-01); status to be decided by the owner after the 2027-01-01 recording."
    ],
    "links": [],
    "probed": false
